@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "description": "Premium noise-cancelling wireless headphones with 30-hour battery life",
+    "price": 2999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "stock": 15,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "description": "Fitness tracker with heart rate monitor and GPS",
+    "price": 4999,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500",
+    "stock": 20,
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "description": "Lightweight running shoes with excellent cushioning",
+    "price": 3499,
+    "category": "Sports",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500",
+    "stock": 30,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Backpack",
+    "description": "Durable travel backpack with laptop compartment",
+    "price": 1999,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500",
+    "stock": 25,
+    "rating": 4.4
+  },
+  {
+    "id": 5,
+    "name": "Coffee Maker",
+    "description": "Automatic coffee maker with programmable timer",
+    "price": 5999,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=500",
+    "stock": 12,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Yoga Mat",
+    "description": "Non-slip yoga mat with carrying strap",
+    "price": 899,
+    "category": "Sports",
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500",
+    "stock": 40,
+    "rating": 4.2
+  },
+  {
+    "id": 7,
+    "name": "Desk Lamp",
+    "description": "LED desk lamp with adjustable brightness",
+    "price": 1499,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=500",
+    "stock": 18,
+    "rating": 4.1
+  },
+  {
+    "id": 8,
+    "name": "Bluetooth Speaker",
+    "description": "Portable waterproof speaker with 12-hour battery",
+    "price": 2499,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500",
+    "stock": 22,
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "name": "Water Bottle",
+    "description": "Insulated stainless steel water bottle, 750ml",
+    "price": 699,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+    "stock": 50,
+    "rating": 4.4
+  },
+  {
+    "id": 10,
+    "name": "Notebook Set",
+    "description": "Premium leather-bound notebook set of 3",
+    "price": 1299,
+    "category": "Accessories",
+    "image": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=500",
+    "stock": 35,
+    "rating": 4.3
+  },
+  {
+    "id": 11,
+    "name": "Gym Bag",
+    "description": "Spacious gym bag with shoe compartment",
+    "price": 1799,
+    "category": "Sports",
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=500",
+    "stock": 28,
+    "rating": 4.2
+  },
+  {
+    "id": 12,
+    "name": "Table Fan",
+    "description": "Quiet oscillating table fan with remote control",
+    "price": 2199,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500",
+    "stock": 15,
+    "rating": 4.0
+  }
+]
